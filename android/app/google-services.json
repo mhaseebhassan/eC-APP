@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "967755710562",
+    "project_id": "byte-cart-9c129",
+    "storage_bucket": "byte-cart-9c129.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:967755710562:android:73cc7415d38b8c0a36113b",
+        "android_client_info": {
+          "package_name": "com.example.bytecart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9O3imcyWzMb-BEbtImuv7y6K9ux-rQ60"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
